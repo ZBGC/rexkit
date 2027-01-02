@@ -1,0 +1,214 @@
+{
+ "blocks": {
+  "agents": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "feed": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "notes": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "reverb": {
+   "1.1.0-preview.4": {
+    "commit": "8a353db6e5",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "8a353db6e5",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rex-agents": {
+   "1.1.0-preview.4": {
+    "commit": "c7a049229a",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "c7a049229a",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rex-roster": {
+   "1.1.0-preview.4": {
+    "commit": "ad172f533e",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "ad172f533e",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rex-sidebar": {
+   "1.1.0-preview.4": {
+    "commit": "e4da842310",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "e4da842310",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rex-wpm": {
+   "1.1.0-preview.4": {
+    "commit": "aabc858a74",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "aabc858a74",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rexkit-chat": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rexkit-projects": {
+   "1.1.0-preview.4": {
+    "commit": "d13527f4d9",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "d13527f4d9",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rexkit-review": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  },
+  "rexkit-usage": {
+   "1.1.0-preview.4": {
+    "commit": "5a9a2f6fac",
+    "date": "2026-12-31",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.4"
+   },
+   "1.1.0-preview.5": {
+    "commit": "5a9a2f6fac",
+    "date": "2027-01-02",
+    "error": "",
+    "ok": true,
+    "rex": "1.1.0-preview.5"
+   }
+  }
+ },
+ "last": {
+  "agents": "1.1.0-preview.5",
+  "feed": "1.1.0-preview.5",
+  "notes": "1.1.0-preview.5",
+  "reverb": "1.1.0-preview.5",
+  "rex-agents": "1.1.0-preview.5",
+  "rex-roster": "1.1.0-preview.5",
+  "rex-sidebar": "1.1.0-preview.5",
+  "rex-wpm": "1.1.0-preview.5",
+  "rexkit-chat": "1.1.0-preview.5",
+  "rexkit-projects": "1.1.0-preview.5",
+  "rexkit-review": "1.1.0-preview.5",
+  "rexkit-usage": "1.1.0-preview.5"
+ },
+ "versions": [
+  "1.1.0-preview.4",
+  "1.1.0-preview.5"
+ ]
+}
